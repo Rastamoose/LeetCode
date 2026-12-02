@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [0001-two-sum](https://github.com/Rastamoose/LeetCode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Rastamoose/LeetCode/tree/master/0217-contains-duplicate) |
+| [0792-binary-search](https://github.com/Rastamoose/LeetCode/tree/master/0792-binary-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -35,4 +36,8 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Rastamoose/LeetCode/tree/master/0125-valid-palindrome) |
+## Binary Search
+|  |
+| ------- |
+| [0792-binary-search](https://github.com/Rastamoose/LeetCode/tree/master/0792-binary-search) |
 <!---LeetCode Topics End-->
